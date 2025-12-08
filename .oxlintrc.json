@@ -1,9 +1,5 @@
 {
-  "plugins": [
-    "unicorn",
-    "typescript",
-    "oxc"
-  ],
+  "plugins": ["unicorn", "typescript", "oxc"],
   "categories": {},
   "rules": {
     "for-direction": "warn",
@@ -77,7 +73,7 @@
     "typescript/no-duplicate-enum-values": "warn",
     "typescript/no-duplicate-type-constituents": "warn",
     "typescript/no-extra-non-null-assertion": "warn",
-    "typescript/no-floating-promises": "warn",
+    "typescript/no-floating-promises": "off",
     "typescript/no-for-in-array": "warn",
     "typescript/no-implied-eval": "warn",
     "typescript/no-meaningless-void-operator": "warn",
